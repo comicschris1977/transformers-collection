@@ -45,6 +45,7 @@ TFWIKI_OVERRIDES = {
     "Bone Shaker":          "Bone_Shaker",
     "Twinmill":             "Twin_Mill",
     "Overdrive":            "Overdrive",
+    "Alpha Bravo":          "Alpha_Bravo",
     "Shredhead":            "Shredhead",
     # Ricochet_(G1) is the Nebulan Targetmaster gun; the robot (a black Jazz
     # repaint, aka Stepper) lives on the Headmasters page.
