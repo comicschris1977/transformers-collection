@@ -44,6 +44,8 @@ TFWIKI_OVERRIDES = {
     "Agent Knight":         "Agent_Knight",
     "Bone Shaker":          "Bone_Shaker",
     "Twinmill":             "Twin_Mill",
+    "Twin Mill":            "Twin_Mill",
+    "Twin Mill (red version)": "Twin_Mill",
     "Overdrive":            "Overdrive",
     "Alpha Bravo":          "Alpha_Bravo",
     "Shredhead":            "Shredhead",
