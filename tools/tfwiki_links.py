@@ -99,6 +99,7 @@ TFWIKI_OVERRIDES = {
 
     # ── G1 rebuilds / sub-modes documented on the original character's page ──
     "Counterpunch":         "Punch_(G1)",            # alt-mode of Punch
+    "Rodimus":              "Rodimus_Prime_(G1)",
     "Goldbug":              "Bumblebee_(G1)",        # rebuilt Bumblebee
     "Powermaster Optimus Prime": "Optimus_Prime_(G1)",  # 1988 PM Prime is one of OP's many toys
 
