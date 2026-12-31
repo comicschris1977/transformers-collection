@@ -92,7 +92,7 @@ TFWIKI_OVERRIDES = {
     "Apelinq":              "Apelinq_(BM)",          # Beast Machines
     "Barrage":              "Barrage_(Insecticon)",  # G1 Insecticon (deluxe)
     "Thunderclash":         "Thunderclash",          # bare disambig - many continuities
-    "Doubledealer":         "Doubledealer",          # bare-name page
+    "Double Dealer":        "Doubledealer",          # bare-name page
     # TFWiki uses lowercase "n" no spaces ("Rack'n'Ruin"); title-case rule
     # would produce capital "N" and 404
     "Rack 'N Ruin":         "Rack%27n%27Ruin_(G1)",
