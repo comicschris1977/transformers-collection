@@ -69,6 +69,8 @@ LINE_HINTS = {
     "Wreck N Rule":         ["Wreckers", "Selects"],
     # Core is a class (Core class), not a line — appears in many lines
     "Core":                 ["Core", "Studio Series", "Legacy", "Cyberverse"],
+    "SS86 Core":            ["Studio Series"],
+    "Legacy Core":          ["Legacy"],
 
     # Retro / reissue / collab
     "Retro Headmasters":    ["Retro", "Headmasters", "Vintage G1"],

@@ -70,6 +70,8 @@ LINE_TO_QUERY = {
     "Generations":          "Generations",
     "Wreck N Rule":         "Wreckers",
     "Core":                 "Core Class",
+    "SS86 Core":            "Studio Series 86 Core",
+    "Legacy Core":          "Legacy Core",
     "Retro Headmasters":    "Retro Headmasters",
     "Retro Toy Version":    "Vintage G1",
     "Crossover":            "Crossovers",
