@@ -3,6 +3,7 @@ Generate the static collection website into docs/.
 Run after fetch_images.py to include toy photos.
 """
 
+import hashlib
 import json
 import sys
 from pathlib import Path
@@ -33,6 +34,14 @@ STATUS_COLOR = {
 }
 
 PLACEHOLDER = "images/placeholder.png"
+
+
+def versioned(img):
+    """Add a content hash to a local image path so a replaced photo is re-downloaded."""
+    path = SITE_DIR / img
+    if img.startswith("http") or not path.is_file():
+        return img
+    return f"{img}?v={hashlib.md5(path.read_bytes()).hexdigest()[:8]}"
 
 
 def build():
@@ -72,14 +81,16 @@ def build():
             "notes":      f["notes"] or "",
             "combiner":   f["combiner"] or "",
             "is_wrecker": f["is_wrecker"],
-            "image":      img,
+            "image":      versioned(img),
             "ebay_avg":   f.get("ebay_avg_price"),
             "ebay_n":     f.get("ebay_sold_count"),
             "ebay_when":  f.get("ebay_updated_at") or "",
         })
 
+    payload = json.dumps(data, ensure_ascii=False)
     with open(SITE_DIR / "data.json", "w", encoding="utf-8") as fh:
-        json.dump(data, fh, ensure_ascii=False)
+        fh.write(payload)
+    data_version = hashlib.md5(payload.encode("utf-8")).hexdigest()[:10]
 
     status_color_js     = json.dumps(STATUS_COLOR)
     status_label_js     = json.dumps(STATUS_LABEL)
@@ -729,7 +740,7 @@ function showMarketBtn(line) {{
 async function init() {{
   // Cache-buster: appended to data.json fetch so browsers always pull fresh
   // after a rebuild rather than serving stale cards.
-  const res = await fetch('data.json?v={today}');
+  const res = await fetch('data.json?v={data_version}');
   figures = await res.json();
   render();
 }}

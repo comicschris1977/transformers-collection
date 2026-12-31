@@ -639,7 +639,7 @@ function showMarketBtn(line) {
 async function init() {
   // Cache-buster: appended to data.json fetch so browsers always pull fresh
   // after a rebuild rather than serving stale cards.
-  const res = await fetch('data.json?v=2026-12-30');
+  const res = await fetch('data.json?v=d4c373669d');
   figures = await res.json();
   render();
 }
