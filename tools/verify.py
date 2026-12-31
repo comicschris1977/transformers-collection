@@ -71,6 +71,7 @@ LINE_HINTS = {
     "Core":                 ["Core", "Studio Series", "Legacy", "Cyberverse"],
     "SS86 Core":            ["Studio Series"],
     "Legacy Core":          ["Legacy"],
+    "WFC: Kingdom Core":    ["War for Cybertron", "Kingdom"],
 
     # Retro / reissue / collab
     "Retro Headmasters":    ["Retro", "Headmasters", "Vintage G1"],

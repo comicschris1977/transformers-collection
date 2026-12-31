@@ -72,6 +72,7 @@ LINE_TO_QUERY = {
     "Core":                 "Core Class",
     "SS86 Core":            "Studio Series 86 Core",
     "Legacy Core":          "Legacy Core",
+    "WFC: Kingdom Core":    "War for Cybertron Kingdom Core",
     "Retro Headmasters":    "Retro Headmasters",
     "Retro Toy Version":    "Vintage G1",
     "Crossover":            "Crossovers",
